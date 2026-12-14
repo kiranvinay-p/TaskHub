@@ -1,0 +1,21 @@
+.app {
+  min-height: 100vh;
+  padding: 30px 20px;
+  background-color: #f4f6fb;
+  font-family: Arial, sans-serif;
+}
+
+.heading {
+  text-align: center;
+  color: #333;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 650px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
